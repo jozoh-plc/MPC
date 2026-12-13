@@ -1,4 +1,4 @@
-# MPC – Dynamic Matrix Control Libraries for B&R Automation Studio 6
+# Model-based predictive controllers (MPC Libraries for B&R Automation Studio 6
 
 This repository contains Model Predictive Control (MPC) libraries based on the **Dynamic Matrix Control (DMC)** algorithm, designed specifically for **B&R Automation Studio 6**.
 
