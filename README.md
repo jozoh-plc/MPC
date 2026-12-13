@@ -8,7 +8,7 @@ The project is divided into three separate libraries depending on the control sy
 
 * **`DMCsiso`** – **Single-Instance SISO** (Single-Input, Single-Output). Ideal for standalone control loops with one manipulated variable and one controlled variable.
 * **`DMCsisoM`** – **Multi-Instance SISO**. Allows running multiple independent SISO DMC controllers simultaneously within a single project without memory or variable conflicts.
-* **`DMCmimoM`** – **Multi-Instance MIMO** (Multiple-Input, Multiple-Output). Designed for complex coupled multivariable systems, supporting multiple parallel MIMO DMC instances.
+* **`MPCmimo`** – **Multi-Instance MIMO** (Multiple-Input, Multiple-Output). Designed for complex coupled multivariable systems, supporting multiple parallel MIMO MPC instances.
 
 ## Installation (B&R Automation Studio 6)
 
