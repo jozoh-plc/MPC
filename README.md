@@ -12,7 +12,7 @@ The project is divided into three separate libraries depending on the control sy
 ## Installation (B&R Automation Studio 6)
 
 1. Go to the **[Releases](../../releases)** section on the right side of this page.
-2. Download the desired library `.zip` package (`DMCsiso.zip`, `DMCsisoM.zip`, or `DMCmimoM.zip`).
+2. Download the desired library `.zip` package (`DMCsisoM.zip`, or `DMCmimoM.zip`).
 3. Open your project in **B&R Automation Studio 6**.
 4. Extract the downloaded *.zip archive.
 5. In the Logical View, select Libraries and add Existing Library (Import Library) from toolbox.
